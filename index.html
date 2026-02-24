@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="logo">NETFLIX</div>
+        <nav>
+            <a id="home-link" class="active">Inicio</a>
+            <a id="movies-link">Películas</a>
+            <a id="tv-link">Series</a>
+        </nav>
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Títulos, personas...">
+            <button onclick="search()">🔎</button>
+        </div>
+    </header>
+
+    <main id="main-content"></main>
+    
+    <!-- Sentinel for Infinite Scroll -->
+    <div id="load-more-trigger"></div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span onclick="closeModal()" class="close-modal">✕</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
